@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "RS Estética Automotiva",
+    "slug": "rs-estetica-final",
+    "icon": "./assets/icon.png",
+    "android": { "package": "com.rsestetica.app" }
+  }
+}
